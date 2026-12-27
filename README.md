@@ -13,6 +13,11 @@
   <img src="https://img.shields.io/badge/React-18.2-61DAFB?logo=react&logoColor=white" alt="React 18" />
   <img src="https://img.shields.io/badge/Vite-4.0-646CFF?logo=vite&logoColor=white" alt="Vite 4" />
   <img src="https://img.shields.io/badge/Status-Frontend%20Prototype-f59e0b" alt="Frontend Prototype" />
+  <a href="https://anushka10-18.github.io/AgriRise/"><img src="https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-222222?logo=githubpages&logoColor=white" alt="Live Demo" /></a>
+</p>
+
+<p align="center">
+  <strong><a href="https://anushka10-18.github.io/AgriRise/">Open Live Website</a></strong>
 </p>
 
 ---
